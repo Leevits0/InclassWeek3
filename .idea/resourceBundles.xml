@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ResourceBundleManager">
+    <file url="file://$PROJECT_DIR$/src/main/resources/MessageBundle.properties" />
+    <file url="file://$PROJECT_DIR$/src/main/resources/MessageBundle_UR_PA.properties" />
+    <file url="file://$PROJECT_DIR$/src/main/resources/MessageBundle_VI_VL.properties" />
+    <file url="file://$PROJECT_DIR$/src/main/resources/MessageBundle_en_EN.properties" />
+    <file url="file://$PROJECT_DIR$/src/main/resources/MessageBundle_fr_FR.properties" />
+    <custom-resource-bundle>
+      <file value="file://$PROJECT_DIR$/src/main/resources/MessageBundle.properties" />
+      <file value="file://$PROJECT_DIR$/src/main/resources/MessageBundle_UR_PA.properties" />
+      <file value="file://$PROJECT_DIR$/src/main/resources/MessageBundle_VI_VL.properties" />
+      <file value="file://$PROJECT_DIR$/src/main/resources/MessageBundle_en_EN.properties" />
+      <file value="file://$PROJECT_DIR$/src/main/resources/MessageBundle_fr_FR.properties" />
+      <base-name>MessageBundle</base-name>
+    </custom-resource-bundle>
+  </component>
+</project>
